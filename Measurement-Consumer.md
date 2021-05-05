@@ -1,0 +1,1 @@
+A Measurement Consumer is an entity that can issue Measurement requests.
